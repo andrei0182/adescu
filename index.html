@@ -1,238 +1,408 @@
 <!DOCTYPE html>
-<html lang="ro">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A.D. Escu – Seria Dex Varney | Noir cu umor negru</title>
-<meta name="description" content="A.D. Escu, autorul seriei Dex Varney: thrillere noir cu umor negru pe Coasta Golfului. Play Me Out Thursday și Whistle Me Down Saturday pe Amazon; edițiile în română pe Google Play.">
-<meta property="og:title" content="A.D. Escu – Seria Dex Varney">
-<meta property="og:description" content="Cinci mii de dolari ca să cânte la o înmormântare. Numai că mortul n-a fost încă livrat.">
+<title>A.D. Escu – The Dex Varney Series | Darkly comic Gulf Coast noir</title>
+<meta name="description" content="A.D. Escu writes the Dex Varney series: darkly comic noir on the Louisiana Gulf Coast. Play Me Out Thursday and Whistle Me Down Saturday are out now on Amazon. Romanian editions coming to Google Play.">
+<meta name="theme-color" content="#0d5a43">
+<meta property="og:title" content="Play Me Out Thursday – A.D. Escu">
+<meta property="og:description" content="Five thousand dollars to play a funeral. The corpse just hasn't been delivered yet.">
 <meta property="og:image" content="https://andrei0182.github.io/adescu/img/play-me-out-thursday.jpg">
-<meta property="og:image:alt" content="Coperta romanului Play Me Out Thursday de A.D. Escu">
+<meta property="og:image:alt" content="Cover of Play Me Out Thursday by A.D. Escu">
 <meta property="og:url" content="https://andrei0182.github.io/adescu/">
 <meta property="og:site_name" content="A.D. Escu">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://andrei0182.github.io/adescu/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  :root {
-    --bg: #121A20;
-    --bg-2: #1A242C;
-    --text: #EFE6D4;
-    --muted: #C9BFAE;
-    --gold: #D4AF5A;
-    --gold-dark: #B8943F;
-    --ink: #121A20;
-    --page: 1180px;
+  @font-face {
+    font-family: "Archivo";
+    font-style: normal; font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+    src: url(fonts/archivo-latin-wdth-normal.woff2) format("woff2-variations");
+    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
   }
+  @font-face {
+    font-family: "Archivo";
+    font-style: normal; font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+    src: url(fonts/archivo-latin-ext-wdth-normal.woff2) format("woff2-variations");
+    unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+  }
+  @font-face {
+    font-family: "Source Serif";
+    font-style: normal; font-weight: 200 900; font-display: swap;
+    src: url(fonts/source-serif-4-latin-standard-normal.woff2) format("woff2-variations");
+    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+  }
+  @font-face {
+    font-family: "Source Serif";
+    font-style: normal; font-weight: 200 900; font-display: swap;
+    src: url(fonts/source-serif-4-latin-ext-standard-normal.woff2) format("woff2-variations");
+    unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+  }
+  @font-face {
+    font-family: "Source Serif";
+    font-style: italic; font-weight: 200 900; font-display: swap;
+    src: url(fonts/source-serif-4-latin-standard-italic.woff2) format("woff2-variations");
+    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+  }
+  @font-face {
+    font-family: "Source Serif";
+    font-style: italic; font-weight: 200 900; font-display: swap;
+    src: url(fonts/source-serif-4-latin-ext-standard-italic.woff2) format("woff2-variations");
+    unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+  }
+
+  :root {
+    /* Fields: each owns a whole region of the sleeve */
+    --emerald: #0d5a43;      /* Thursday: the heron's elevator light, deepened */
+    --emerald-deep: #08402f;
+    --emerald-glow: #4fd49d;
+    --amber: #e3a02f;        /* Saturday: the parrot's lamp */
+    --amber-ink: #2a1c05;
+    --ink: #13191e;          /* cover navy-black */
+    --ink-2: #1c252c;
+    --red: #c23a26;          /* Mildred's needle */
+    --red-dark: #a42d1b;
+    --paper: #f3eee4;        /* type on dark fields */
+    --paper-dim: #d4ecdf;    /* secondary type on emerald */
+    --paper-ink: #b9c3c9;    /* secondary type on ink */
+    --vinyl: #0b0c0d;
+
+    --sans: "Archivo", "Arial Narrow", sans-serif;
+    --serif: "Source Serif", Georgia, serif;
+    --page: 1240px;
+    --gut: clamp(1.25rem, 4vw, 3rem);
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scrollbar-color: var(--emerald-glow) var(--ink); }
   body {
     margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 400 1.0625rem/1.65 "Lora", Georgia, serif;
+    background: var(--ink);
+    color: var(--paper);
+    font: 400 1.0625rem/1.6 var(--serif);
     -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
   }
-  img { display: block; max-width: 100%; height: auto; }
-  a { color: inherit; }
-  .wrap { width: 100%; max-width: var(--page); margin: 0 auto; padding: 0 1.25rem; }
-  @media (min-width: 768px) { .wrap { padding: 0 2.5rem; } }
+  ::selection { background: var(--red); color: var(--paper); }
+  img, video { display: block; max-width: 100%; }
+  img { height: auto; }
+  a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
+  :focus-visible { outline: 3px solid var(--paper); outline-offset: 3px; }
+  h1, h2, h3, p { margin: 0; }
+  .wrap { width: 100%; max-width: var(--page); margin: 0 auto; padding: 0 var(--gut); }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-  h1, h2, h3, .overline, .btn, .brand {
-    font-family: "Oswald", "Arial Narrow", sans-serif;
+  /* Sleeve lettering: ultra-condensed, heavy, tight */
+  .cut {
+    font-family: var(--sans);
+    font-stretch: 62%;
+    font-weight: 850;
     text-transform: uppercase;
-    font-weight: 500;
+    line-height: 0.86;
+    letter-spacing: -0.01em;
   }
-  h1, h2, h3 { margin: 0; line-height: 1.05; letter-spacing: 0.01em; }
-  h1 { font-size: clamp(2.6rem, 7vw, 5rem); }
-  h2 { font-size: clamp(2rem, 4.5vw, 3rem); }
-  h3 { font-size: 1.6rem; }
-  p { margin: 0; }
-  .overline { color: var(--gold); font-size: 0.8rem; letter-spacing: 0.3em; }
-  .muted { color: var(--muted); }
-  .italic { font-style: italic; }
-  .gold { color: var(--gold); }
-
-  /* Header */
-  header { border-bottom: 1px solid rgba(212,175,90,0.15); }
-  header .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 1rem; }
-  .brand { font-size: 1.25rem; letter-spacing: 0.15em; text-decoration: none; }
-  nav { display: flex; gap: 1.25rem; flex-wrap: wrap; }
-  nav a { font-size: 0.95rem; text-decoration: none; color: var(--muted); }
-  nav a:hover, nav a:focus-visible { color: var(--gold); }
-  @media (max-width: 560px) { nav { display: none; } }
+  .code {
+    font-family: var(--sans);
+    font-stretch: 100%;
+    font-weight: 600;
+    font-size: 0.78rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-variant-numeric: tabular-nums;
+  }
 
   /* Buttons */
   .btn {
-    display: inline-flex; align-items: center; justify-content: center;
-    min-height: 48px; padding: 0 1.5rem;
-    font-size: 0.95rem; letter-spacing: 0.12em; text-decoration: none;
-    border: 1px solid var(--gold);
-    transition: background-color .2s, color .2s, transform .1s;
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+    min-height: 52px; padding: 0 1.6rem;
+    font-family: var(--sans); font-stretch: 90%; font-weight: 750; font-size: 1rem;
+    letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none;
+    border: 0; border-radius: 2px; cursor: pointer;
+    transition: background-color .2s var(--ease), transform .15s var(--ease), box-shadow .2s var(--ease);
   }
-  .btn:active { transform: scale(0.97); }
-  .btn-primary { background: var(--gold); color: var(--ink); }
-  .btn-primary:hover, .btn-primary:focus-visible { background: var(--gold-dark); border-color: var(--gold-dark); }
-  .btn-outline { background: transparent; color: var(--gold); }
-  .btn-outline:hover, .btn-outline:focus-visible { background: rgba(212,175,90,0.12); }
-  .btn-soon { background: transparent; color: var(--muted); border-color: rgba(201,191,174,0.4); cursor: default; }
-  .btn:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+  .btn svg { width: 1.1em; height: 1.1em; flex: none; }
+  .btn:active { transform: translateY(1px) scale(0.98); }
+  .btn-red { background: var(--red); color: #fff; box-shadow: 0 10px 24px -10px rgba(0,0,0,0.6); }
+  .btn-red:hover { background: var(--red-dark); }
+  .btn-ink { background: var(--ink); color: var(--paper); box-shadow: 0 10px 24px -12px rgba(0,0,0,0.45); }
+  .btn-ink:hover { background: #000; }
+  .btn-soon {
+    background: transparent; color: var(--paper); cursor: default;
+    border: 1.5px dashed rgba(243,238,228,0.55);
+  }
 
-  /* Sections */
-  section { padding: 5rem 0; }
-  .alt { background: var(--bg-2); }
-  .stack > * + * { margin-top: 1.25rem; }
-  .intro { max-width: 42rem; }
+  /* ───────── Header: the sleeve's top line ───────── */
+  .top { background: var(--emerald); }
+  .top .wrap {
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    min-height: 60px; border-bottom: 1px solid rgba(243,238,228,0.22);
+  }
+  .brand { font-family: var(--sans); font-stretch: 75%; font-weight: 800; font-size: 1.3rem; letter-spacing: 0.14em; text-decoration: none; text-transform: uppercase; }
+  .top nav { display: flex; gap: 1.5rem; }
+  .top nav a { font-family: var(--sans); font-weight: 600; font-size: 0.9rem; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--paper-dim); padding: 0.5rem 0; }
+  .top nav a:hover { color: var(--paper); text-decoration: underline; }
+  @media (max-width: 640px) { .top nav a:not(.keep) { display: none; } }
 
-  /* Hero */
-  .hero { padding: 4rem 0 5rem; }
-  .hero .wrap { display: grid; gap: 3rem; align-items: center; }
-  @media (min-width: 960px) { .hero .wrap { grid-template-columns: 1.2fr 1fr; } }
-  .hero .tagline { font-size: 1.25rem; font-style: italic; max-width: 34rem; }
-  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; padding-top: 0.5rem; }
-  .hero-cover { width: 100%; max-width: 380px; margin: 0 auto; box-shadow: 0 30px 60px rgba(0,0,0,0.55); }
+  /* ───────── Side A: the front of the sleeve ───────── */
+  .front { background: var(--emerald); overflow: hidden; position: relative; isolation: isolate; }
+  .front::before { /* the elevator light, behind the record */
+    content: ""; position: absolute; z-index: -1; inset: auto -10% -30% 35%; height: 90%;
+    background: radial-gradient(closest-side, rgba(52,192,138,0.38), transparent 70%);
+  }
+  .front .wrap {
+    display: grid; grid-template-columns: 1fr; gap: 1.5rem;
+    padding-top: clamp(1.25rem, 4vw, 3rem); padding-bottom: clamp(2.5rem, 6vw, 5rem);
+  }
+  .title-block { display: grid; gap: 0.35rem; }
+  .title-block .cat { color: var(--paper-dim); }
+  .title-block .small { font-size: clamp(2.5rem, 9vw, 6rem); color: var(--paper); }
+  .title-block .huge {
+    font-size: clamp(5.4rem, 25vw, 15.5rem);
+    color: var(--paper);
+    letter-spacing: -0.02em;
+    margin-left: -0.04em;
+  }
+  .title-block .huge span { color: var(--emerald-glow); }
 
-  /* Books */
-  .books { display: grid; gap: 3.5rem; margin-top: 3rem; }
-  @media (min-width: 860px) { .books { grid-template-columns: 1fr 1fr; } }
-  .book { display: grid; gap: 1.5rem; align-items: start; }
-  @media (min-width: 520px) { .book { grid-template-columns: 180px 1fr; } }
-  .book img, .cover-missing { width: 180px; box-shadow: 0 18px 40px rgba(0,0,0,0.5); }
-  .cover-missing { aspect-ratio: 5 / 8; background: var(--bg-2); border: 1px solid rgba(212,175,90,0.3); }
-  .book .stack > * + * { margin-top: 0.75rem; }
-  .book .formats { font-size: 0.95rem; }
-  .book .btn { margin-top: 0.75rem; }
+  .sleeve-row { display: grid; grid-template-columns: 1fr; gap: 1.75rem; align-items: end; }
+  .sleeve-art { position: relative; width: min(42vw, 300px); }
+  .sleeve-art .cover { position: relative; z-index: 2; width: 100%; aspect-ratio: 5 / 8; object-fit: cover; box-shadow: 0 24px 50px -18px rgba(0,0,0,0.75); }
 
-  /* About */
-  .links { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; }
-  .links a { text-underline-offset: 4px; }
-  .links a:hover, .links a:focus-visible { color: var(--gold); }
+  /* The record, sliding out from behind the cover */
+  .record {
+    position: absolute; z-index: 1; top: 50%; left: 0;
+    width: 96%; aspect-ratio: 1; border-radius: 50%;
+    transform: translate(52%, -50%);
+    background:
+      radial-gradient(circle at 50% 50%, transparent 0 31%, rgba(255,255,255,0.05) 31.5%, transparent 32%),
+      repeating-radial-gradient(circle at 50% 50%, #121416 0 1.2px, #070809 1.2px 2.6px),
+      var(--vinyl);
+    box-shadow: 0 20px 40px -16px rgba(0,0,0,0.8), inset 0 0 0 2px rgba(255,255,255,0.04);
+    animation: slide-out 1.4s var(--ease) 0.25s both;
+  }
+  .record::after { /* sheen */
+    content: ""; position: absolute; inset: 0; border-radius: 50%;
+    background: conic-gradient(from 210deg, transparent 0 8%, rgba(255,255,255,0.10) 12%, transparent 18% 58%, rgba(255,255,255,0.07) 62%, transparent 68%);
+  }
+  .label {
+    position: absolute; inset: 31%; border-radius: 50%;
+    background: var(--red); color: var(--paper);
+    display: grid; place-content: center; text-align: center; gap: 0.15rem;
+    font-family: var(--sans); text-transform: uppercase;
+    transition: transform 1.2s var(--ease);
+  }
+  .label b { font-stretch: 62%; font-weight: 850; font-size: clamp(0.7rem, 2.6vw, 1.05rem); line-height: 0.95; letter-spacing: 0.02em; }
+  .label small { font-size: clamp(0.42rem, 1.3vw, 0.55rem); font-weight: 600; letter-spacing: 0.18em; }
+  .label::after { content: ""; position: absolute; left: 50%; top: 50%; width: 6%; aspect-ratio: 1; border-radius: 50%; background: var(--emerald-deep); transform: translate(-50%, -50%); }
+  .label .mid { margin-top: 1.4em; }
+  .sleeve-art:hover .label { transform: rotate(200deg); }
+  @keyframes slide-out { from { transform: translate(4%, -50%) rotate(-40deg); } to { transform: translate(52%, -50%) rotate(0deg); } }
 
-  /* Trailers */
-  .trailers { display: grid; gap: 2rem; margin-top: 3rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
-  .trailer { display: flex; flex-direction: column; gap: 0.75rem; }
-  .trailer video { width: 100%; aspect-ratio: 9 / 16; background: #000; box-shadow: 0 18px 40px rgba(0,0,0,0.5); }
-  .trailer h3 { font-size: 1.15rem; }
-  .trailer .meta { font-size: 0.9rem; }
-  .trailer .dl { font-size: 0.9rem; color: var(--gold); text-underline-offset: 4px; }
+  .pitch { display: grid; gap: 1.1rem; max-width: 36rem; }
+  .pitch .hook { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.35rem, 4.2vw, 2rem); line-height: 1.3; color: var(--paper); text-wrap: balance; }
+  .pitch .more { color: var(--paper-dim); max-width: 34rem; }
+  .pitch .formats { color: var(--paper-dim); }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: center; }
+  .actions .alt { font-family: var(--sans); font-weight: 600; font-size: 0.95rem; color: var(--paper); }
 
-  footer { padding: 2.5rem 0; border-top: 1px solid rgba(212,175,90,0.15); font-size: 0.9rem; }
+  @media (min-width: 900px) {
+    .sleeve-row { grid-template-columns: minmax(0, 1fr) auto; gap: 3rem; }
+    .sleeve-art { width: 280px; margin-right: 150px; margin-top: -1.5rem; }
+    .pitch { order: -1; }
+  }
+  @media (min-width: 1200px) {
+    .sleeve-art { width: 310px; margin-top: -3rem; }
+  }
+
+  /* ───────── Side A, track 2: Saturday on amber ───────── */
+  .saturday { background: var(--amber); color: var(--amber-ink); padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
+  .saturday .wrap { display: grid; gap: 2rem; align-items: center; }
+  .saturday h2 { font-size: clamp(3.2rem, 13vw, 8.5rem); }
+  .saturday h2 .line { display: block; }
+  .saturday h2 .sm { font-size: clamp(1.6rem, 6.2vw, 4.1rem); }
+  .saturday .body { display: grid; gap: 1rem; max-width: 34rem; }
+  .saturday .lede { font-style: italic; font-weight: 500; font-size: clamp(1.25rem, 3.4vw, 1.6rem); line-height: 1.32; }
+  .saturday .formats { color: #4a3510; }
+  .saturday img { width: min(46vw, 240px); aspect-ratio: 5 / 8; object-fit: cover; box-shadow: 0 22px 44px -18px rgba(42,28,5,0.75); transform: rotate(-2.5deg); }
+  @media (min-width: 900px) {
+    .saturday .wrap { grid-template-columns: auto 1fr; column-gap: 4rem; }
+    .saturday img { grid-row: span 2; width: 260px; }
+  }
+
+  /* ───────── Back of the sleeve: the track list ───────── */
+  .back { background: var(--ink); padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
+  .back .wrap { display: grid; gap: 2.5rem; }
+  .back h2 { font-size: clamp(3rem, 10vw, 6rem); }
+  .back .intro { color: var(--paper-ink); max-width: 38rem; margin-top: 1rem; }
+  .sides { display: grid; gap: 2.5rem; }
+  @media (min-width: 900px) { .sides { grid-template-columns: 1fr 1fr; gap: 4rem; } }
+  .side h3 { font-family: var(--sans); font-stretch: 75%; font-weight: 800; font-size: 1.05rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--emerald-glow); padding-bottom: 0.75rem; border-bottom: 2px solid var(--paper); }
+  .tracks { list-style: none; margin: 0; padding: 0; }
+  .tracks li { display: grid; grid-template-columns: 2.6rem 1fr auto; gap: 0.25rem 1rem; align-items: baseline; padding: 1rem 0; border-bottom: 1px solid rgba(243,238,228,0.14); }
+  .tracks .n { color: var(--paper-ink); }
+  .tracks .t { font-family: var(--sans); font-stretch: 80%; font-weight: 700; font-size: clamp(1.1rem, 3vw, 1.35rem); line-height: 1.15; }
+  .tracks .s { font-family: var(--sans); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--paper-ink); white-space: nowrap; }
+  .tracks .out .s a { color: var(--paper); background: var(--red); padding: 0.45rem 0.8rem; text-decoration: none; border-radius: 2px; display: inline-block; }
+  .tracks .out .s a:hover { background: var(--red-dark); }
+  .tracks .soon .t { color: var(--paper-ink); }
+
+  /* ───────── Session footage (trailers) ───────── */
+  #trailere { background: var(--emerald-deep); padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
+  #trailere h2 { font-size: clamp(3rem, 10vw, 6rem); }
+  #trailere .intro { color: var(--paper-dim); max-width: 40rem; margin-top: 1rem; }
+  .trailers { display: grid; gap: 2rem 1.25rem; margin-top: 2.75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+  @media (max-width: 520px) { .trailers { grid-template-columns: 1fr 1fr; gap: 1.5rem 0.9rem; } }
+  .trailer { display: flex; flex-direction: column; gap: 0.6rem; }
+  .trailer video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #000; border-radius: 2px; box-shadow: 0 18px 36px -18px rgba(0,0,0,0.8); }
+  .trailer h3 { font-family: var(--sans); font-stretch: 80%; font-weight: 700; font-size: 1.05rem; line-height: 1.2; }
+  .trailer .meta { font-size: 0.85rem; color: var(--paper-dim); }
+  .trailer .dl { font-family: var(--sans); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--emerald-glow); }
+  .trailer .dl:hover { color: var(--paper); }
+
+  /* ───────── Romanian pressing ───────── */
+  #romana { background: #b8331f; padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
+  #romana h2 { font-size: clamp(2.8rem, 9vw, 5.5rem); }
+  #romana .intro { max-width: 36rem; margin-top: 1rem; color: #fbe3dc; }
+  .ro-books { display: grid; gap: 2.5rem; margin-top: 2.75rem; }
+  @media (min-width: 860px) { .ro-books { grid-template-columns: 1fr 1fr; gap: 3rem; } }
+  .ro-book { display: grid; grid-template-columns: 130px 1fr; gap: 1.25rem; align-items: start; }
+  .ro-book img { width: 130px; aspect-ratio: 5 / 8; object-fit: cover; box-shadow: 0 18px 36px -16px rgba(60,10,4,0.8); }
+  .ro-book .stack { display: grid; gap: 0.7rem; justify-items: start; }
+  .ro-book h3 { font-size: clamp(1.8rem, 5vw, 2.4rem); }
+  .ro-book p { color: #fbe3dc; font-size: 1rem; }
+
+  /* ───────── Liner notes (about) ───────── */
+  #autor { background: var(--ink); padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
+  #autor .wrap { display: grid; gap: 1.5rem; }
+  #autor h2 { font-size: clamp(3rem, 10vw, 6rem); }
+  #autor .notes { font-size: clamp(1.15rem, 2.6vw, 1.35rem); line-height: 1.55; max-width: 40rem; text-wrap: pretty; }
+  .links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+  .links a {
+    font-family: var(--sans); font-weight: 650; font-size: 0.9rem; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none;
+    padding: 0.7rem 1rem; border: 1.5px solid rgba(243,238,228,0.4); border-radius: 2px;
+    transition: border-color .2s var(--ease), background-color .2s var(--ease);
+  }
+  .links a:hover { border-color: var(--paper); background: var(--ink-2); }
+
+  footer { background: var(--ink); border-top: 1px solid rgba(243,238,228,0.14); padding: 2rem 0 2.5rem; font-size: 0.85rem; color: var(--paper-ink); }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 2rem; }
 
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .btn { transition: none; }
+    .record { animation: none; }
+    .label, .btn { transition: none; }
+    .sleeve-art:hover .label { transform: none; }
   }
 </style>
 </head>
 <body>
 
-<header>
+<header class="top">
   <div class="wrap">
     <a class="brand" href="#">A.D. Escu</a>
-    <nav aria-label="Navigare">
-      <a href="#seria" lang="en">In English</a>
-      <a href="#romana">În română</a>
-      <a href="#trailere">Trailere</a>
-      <a href="#autor">Despre autor</a>
+    <nav aria-label="Main">
+      <a href="#series">The series</a>
+      <a href="#trailere">Trailers</a>
+      <a class="keep" href="#romana" lang="ro">Română</a>
+      <a href="#autor">Author</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <!-- Hero -->
-  <section class="hero" aria-labelledby="hero-title">
+  <!-- Side A: vol. 1 -->
+  <section class="front" aria-labelledby="hero-title">
     <div class="wrap">
-      <div class="stack">
-        <p class="overline">A.D. Escu · Seria Dex Varney</p>
-        <h1 id="hero-title">Noir cu umor negru pe Coasta Golfului</h1>
-        <p class="tagline muted">Cinci mii de dolari ca să cânte la o înmormântare. Numai că mortul n-a fost încă livrat.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#seria" lang="en">English editions on Amazon</a>
-          <a class="btn btn-outline" href="#romana">Edițiile în română</a>
+      <h1 id="hero-title" class="title-block">
+        <span class="cut small">Play me out</span>
+        <span class="cut huge">Thurs<span>day</span></span>
+      </h1>
+
+      <div class="sleeve-row">
+        <div class="sleeve-art">
+          <img class="cover" src="img/play-me-out-thursday.jpg" width="800" height="1280"
+               alt="Cover of Play Me Out Thursday by A.D. Escu: a heron standing in a green-lit hotel elevator" fetchpriority="high">
+          <div class="record" aria-hidden="true">
+            <div class="label">
+              <small>Side A · 33⅓</small>
+              <b>Play me out<br>Thursday</b>
+              <small class="mid">A.D. Escu</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="pitch">
+          <p class="hook">Five thousand dollars to play a funeral. The corpse just hasn't been delivered yet.</p>
+          <div class="actions">
+            <a class="btn btn-red" href="https://books2read.com/u/6QyvqE" target="_blank" rel="noopener">
+              Buy on Amazon
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+            </a>
+            <a class="alt" href="#trailere">Watch the trailers</a>
+          </div>
+          <p class="more">An elegant woman in an emerald dress hires Dex Varney, a broke trumpet player with a split lip, to play at her own funeral next Thursday. Then she turns up dead at the bottom of the hotel's empty pool.</p>
+          <p class="code formats">Dex Varney, book one of seven · Kindle · Paperback · Read free with Kindle+</p>
         </div>
       </div>
-      <img class="hero-cover" src="img/play-me-out-thursday.jpg" width="800" height="1280"
-           alt="Coperta romanului Play Me Out Thursday de A.D. Escu" fetchpriority="high">
     </div>
   </section>
 
-  <!-- English editions -->
-  <section id="seria" class="alt" lang="en" aria-labelledby="seria-title">
+  <!-- Side A, track 2: vol. 2 -->
+  <section class="saturday" aria-labelledby="sat-title">
     <div class="wrap">
-      <div class="intro stack">
-        <p class="overline">In English, on Amazon</p>
-        <h2 id="seria-title">The Dex Varney Series</h2>
-        <p class="muted">Darkly comic noir on the Louisiana Gulf Coast. Dex Varney is a broke trumpet player with a split lip, a 1962 Martin named Mildred, and a habit of taking the gigs nobody else in Port Mercy will touch.</p>
-      </div>
-      <div class="books">
-        <article class="book">
-          <img src="img/play-me-out-thursday.jpg" width="180" height="288" loading="lazy" alt="Play Me Out Thursday cover">
-          <div class="stack">
-            <p class="overline">Volumul 1</p>
-            <h3>Play Me Out Thursday</h3>
-            <p class="muted">Five thousand dollars to play a funeral. The corpse just hasn't been delivered yet. An elegant woman in an emerald dress hires Dex to play at her own funeral next Thursday. Then she turns up dead at the bottom of the hotel's empty pool.</p>
-            <p class="formats gold italic">Kindle · Paperback · Read free with Kindle+</p>
-            <a class="btn btn-primary" href="https://books2read.com/u/6QyvqE" target="_blank" rel="noopener">Buy on Amazon</a>
-          </div>
-        </article>
-        <article class="book">
-          <img src="img/whistle-me-down-saturday.jpg" width="180" height="288" loading="lazy" alt="Whistle Me Down Saturday cover">
-          <div class="stack">
-            <p class="overline">Volumul 2</p>
-            <h3>Whistle Me Down Saturday</h3>
-            <p class="muted">Five thousand dollars for a parrot. Nobody offers that for a parrot. Six weeks after the storm, an African grey starts repeating a woman's voice, and the man who could have explained it turns up dead three doors down. The bulldozer comes Saturday at eight.</p>
-            <p class="formats gold italic">Kindle · Pre-order, out December 4, 2026</p>
-            <a class="btn btn-primary" href="https://books2read.com/u/WKjGLD" target="_blank" rel="noopener">Pre-order on Amazon</a>
-          </div>
-        </article>
+      <img src="img/whistle-me-down-saturday.jpg" width="800" height="1280" loading="lazy"
+           alt="Cover of Whistle Me Down Saturday: an African grey parrot perched on a wall telephone">
+      <h2 id="sat-title" class="cut"><span class="line sm">Whistle me down</span><span class="line">Saturday</span></h2>
+      <div class="body">
+        <p class="lede">Five thousand dollars for a parrot. Nobody offers that for a parrot.</p>
+        <p>Six weeks after the storm, an African grey starts repeating a woman's voice, and the man who could have explained it turns up dead three doors down. The bulldozer comes Saturday at eight.</p>
+        <p class="code formats">Book two · Kindle · Out now</p>
+        <div class="actions"><a class="btn btn-ink" href="https://books2read.com/u/WKjGLD" target="_blank" rel="noopener">
+          Buy on Amazon
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+        </a></div>
       </div>
     </div>
   </section>
 
-  <!-- Romanian editions -->
-  <section id="romana" aria-labelledby="romana-title">
+  <!-- Back of the sleeve: the series -->
+  <section id="series" class="back" aria-labelledby="series-title">
     <div class="wrap">
-      <div class="intro stack">
-        <p class="overline">Pe Google Play Cărți</p>
-        <h2 id="romana-title">Edițiile în română</h2>
-        <p class="muted">Ambele volume, traduse în română, apar ca ebook pe Google Play Cărți.</p>
+      <div>
+        <h2 id="series-title" class="cut">The Dex Varney sessions</h2>
+        <p class="intro">Darkly comic noir on the Louisiana Gulf Coast. Dex Varney is a broke trumpet player with a 1962 Martin named Mildred and a habit of taking the gigs nobody else in Port Mercy will touch. Seven books, one for every day of the week, read in this order.</p>
       </div>
-      <div class="books">
-        <article class="book">
-          <img src="img/joi-canta-mi-finalul.jpg" width="180" height="288" loading="lazy" alt="Coperta Joi, cântă-mi finalul">
-          <div class="stack">
-            <p class="overline">Volumul 1</p>
-            <h3>Joi, cântă-mi finalul</h3>
-            <p class="muted">O femeie în rochie smarald îl plătește pe Dex să cânte joia viitoare la propria ei înmormântare. Apoi e găsită moartă în piscina goală a hotelului.</p>
-            <!-- Când cartea e pe Google Play: înlocuiește <span> cu <a class="btn btn-primary" href="LINK" target="_blank" rel="noopener">Cumpără pe Google Play</a> -->
-            <span class="btn btn-soon" aria-disabled="true">În curând pe Google Play</span>
-          </div>
-        </article>
-        <article class="book">
-          <img src="img/fluiera-mi-sambata.jpg" width="180" height="288" loading="lazy" alt="Coperta Fluieră-mi sâmbătă">
-          <div class="stack">
-            <p class="overline">Volumul 2</p>
-            <h3>Fluieră-mi sâmbătă</h3>
-            <p class="muted">Un papagal cenușiu african repetă o propoziție pe care n-ar fi trebuit s-o învețe niciodată. Buldozerele vin sâmbătă la opt.</p>
-            <span class="btn btn-soon" aria-disabled="true">În curând pe Google Play</span>
-          </div>
-        </article>
+      <div class="sides">
+        <div class="side">
+          <h3>Side A</h3>
+          <ol class="tracks">
+            <li class="out"><span class="code n">A1</span><span class="t">Play Me Out Thursday</span><span class="s"><a href="https://books2read.com/u/6QyvqE" target="_blank" rel="noopener">Buy<span class="sr-only"> Play Me Out Thursday</span></a></span></li>
+            <li class="out"><span class="code n">A2</span><span class="t">Whistle Me Down Saturday</span><span class="s"><a href="https://books2read.com/u/WKjGLD" target="_blank" rel="noopener">Buy<span class="sr-only"> Whistle Me Down Saturday</span></a></span></li>
+            <li class="soon"><span class="code n">A3</span><span class="t">Bury Me Friday</span><span class="s">In the works</span></li>
+            <li class="soon"><span class="code n">A4</span><span class="t">Sing Me Home Sunday</span><span class="s">In the works</span></li>
+          </ol>
+        </div>
+        <div class="side">
+          <h3>Side B</h3>
+          <ol class="tracks" start="5">
+            <li class="soon"><span class="code n">B1</span><span class="t">Count Me In Monday</span><span class="s">In the works</span></li>
+            <li class="soon"><span class="code n">B2</span><span class="t">Throw Me Something Tuesday</span><span class="s">In the works</span></li>
+            <li class="soon"><span class="code n">B3</span><span class="t">Leave Me Be Wednesday</span><span class="s">Finale</span></li>
+          </ol>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Trailers (newest first; the daily promo task adds one <article> per trailer) -->
-  <section id="trailere" class="alt" aria-labelledby="trailere-title">
+  <section id="trailere" aria-labelledby="trailere-title">
     <div class="wrap">
-      <div class="intro stack">
-        <p class="overline">Trailere</p>
-        <h2 id="trailere-title">Scene din carte</h2>
-        <p class="muted">Scurte trailere cu scene din romane; narațiunea e citată cuvânt cu cuvânt din carte (în engleză). Imaginile și vocea sunt generate cu AI.</p>
-      </div>
+      <h2 id="trailere-title" class="cut">Session footage</h2>
+      <p class="intro">Short trailers from scenes in the books. The narration is quoted word for word from the novels; the images and the voice are generated with AI.</p>
       <div class="trailers">
         <!-- TRAILERS:START -->
         <article class="trailer" lang="en">
@@ -276,26 +446,53 @@
     </div>
   </section>
 
-  <!-- About -->
+  <!-- Romanian editions -->
+  <section id="romana" lang="ro" aria-labelledby="romana-title">
+    <div class="wrap">
+      <h2 id="romana-title" class="cut">Edițiile în română</h2>
+      <p class="intro">Ambele volume, traduse în română, apar ca ebook pe Google Play Cărți.</p>
+      <div class="ro-books">
+        <article class="ro-book">
+          <img src="img/joi-canta-mi-finalul.jpg" width="130" height="208" loading="lazy" alt="Coperta romanului Joi, cântă-mi finalul">
+          <div class="stack">
+            <h3 class="cut">Joi, cântă-mi finalul</h3>
+            <p>O femeie în rochie smarald îl plătește pe Dex să cânte joia viitoare la propria ei înmormântare. Apoi e găsită moartă în piscina goală a hotelului.</p>
+            <!-- Când cartea e pe Google Play: înlocuiește <span> cu <a class="btn btn-ink" href="LINK" target="_blank" rel="noopener">Cumpără pe Google Play</a> -->
+            <span class="btn btn-soon" aria-disabled="true">În curând pe Google Play</span>
+          </div>
+        </article>
+        <article class="ro-book">
+          <img src="img/fluiera-mi-sambata.jpg" width="130" height="208" loading="lazy" alt="Coperta romanului Fluieră-mi sâmbătă">
+          <div class="stack">
+            <h3 class="cut">Fluieră-mi sâmbătă</h3>
+            <p>Un papagal cenușiu african repetă o propoziție pe care n-ar fi trebuit s-o învețe niciodată. Buldozerele vin sâmbătă la opt.</p>
+            <span class="btn btn-soon" aria-disabled="true">În curând pe Google Play</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Liner notes: about the author -->
   <section id="autor" aria-labelledby="autor-title">
     <div class="wrap">
-      <div class="intro stack">
-        <p class="overline">Despre autor</p>
-        <h2 id="autor-title">A.D. Escu</h2>
-        <p style="font-size:1.15rem">A.D. Escu scrie romane polițiste întunecate și amuzante despre oameni care ar prefera să se uite în altă parte și despre singura săptămână în care nu mai pot. Crescut cu discuri de jazz și romane noir de buzunar, e autorul seriei Dex Varney: „Joi, cântă-mi finalul” și „Fluieră-mi sâmbătă”.</p>
-        <div class="links">
-          <a href="https://www.amazon.com/stores/author/B0HRKKF6C5" target="_blank" rel="noopener">Pagina de autor Amazon</a>
-          <a href="https://www.goodreads.com/author/show/73748365.A_D_Escu" target="_blank" rel="noopener">Goodreads</a>
-          <a href="https://www.facebook.com/profile.php?id=61596271032290" target="_blank" rel="noopener">Facebook</a>
-          <a href="https://www.tiktok.com/@pugilistul" target="_blank" rel="noopener">TikTok</a>
-        </div>
+      <h2 id="autor-title" class="cut">Liner notes</h2>
+      <p class="notes">A.D. Escu writes dark, funny crime novels about people who would rather look the other way, and the one week they can't. Raised on jazz records and pocket noir paperbacks, he is the author of the Dex Varney series: <i>Play Me Out Thursday</i> and <i>Whistle Me Down Saturday</i>.</p>
+      <div class="links">
+        <a href="https://www.amazon.com/stores/author/B0HRKKF6C5" target="_blank" rel="noopener">Amazon author page</a>
+        <a href="https://www.goodreads.com/author/show/73748365.A_D_Escu" target="_blank" rel="noopener">Goodreads</a>
+        <a href="https://www.facebook.com/profile.php?id=61596271032290" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.tiktok.com/@pugilistul" target="_blank" rel="noopener">TikTok</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap muted">© 2026 A.D. Escu</div>
+  <div class="wrap">
+    <span>© 2026 A.D. Escu</span>
+    <span>Trailer images and voices are AI-generated.</span>
+  </div>
 </footer>
 
 </body>
