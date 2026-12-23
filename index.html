@@ -147,6 +147,13 @@
   .top nav a:hover { color: var(--paper); text-decoration: underline; }
   @media (max-width: 640px) { .top nav a:not(.keep) { display: none; } }
 
+  /* ───────── Free story strip ───────── */
+  .free { display: block; background: var(--ink); color: var(--paper); text-decoration: none; }
+  .free .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 1.5rem; padding-top: 0.85rem; padding-bottom: 0.85rem; }
+  .free .what { font-style: italic; font-size: 1.05rem; line-height: 1.4; }
+  .free .go { font-family: var(--sans); font-weight: 750; font-size: 0.95rem; letter-spacing: 0.04em; color: var(--amber); text-decoration: underline; text-underline-offset: 0.25em; }
+  .free:hover .go { color: var(--paper); }
+
   /* ───────── Side A: the front of the sleeve ───────── */
   .front { background: var(--emerald); overflow: hidden; position: relative; isolation: isolate; }
   .front::before { /* the elevator light, behind the record */
@@ -312,6 +319,13 @@
     </nav>
   </div>
 </header>
+
+<a class="free" href="https://a-d-escu.kit.com/fascinating-rhythm" target="_blank" rel="noopener">
+  <span class="wrap">
+    <span class="what">A church full of people heard the wedding vows. Dex's trumpet heard a lie.</span>
+    <span class="go">Read a free Dex Varney story</span>
+  </span>
+</a>
 
 <main>
   <!-- Side A: vol. 1 -->
