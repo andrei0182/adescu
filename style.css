@@ -158,6 +158,31 @@ body { min-height: 100vh; display: flex; flex-direction: column; } main { flex: 
 .red { background: #a92e1b; } .red .lede, .red p { color: #fdeae4; }
 .head-row { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem 2rem; }
 
+
+/* Email signup (Kit) */
+.signup { display: grid; gap: 0.6rem; width: 100%; max-width: 32rem; }
+.signup label { font-family: var(--sans); font-weight: 650; }
+.signup .row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.signup input { flex: 1 1 14rem; min-width: 0; min-height: 52px; padding: 0 1rem; font: 500 1.05rem var(--sans); color: #13191e; background: #fff; border: 0; border-radius: 2px; }
+.signup input::placeholder { color: #5d666d; }
+.signup .btn { flex: 0 0 auto; }
+.signup small { font-family: var(--sans); font-size: 0.88rem; color: var(--paper-ink); }
+.violet { background: #47306b; } .violet .lede, .violet .signup small { color: #e6dbf5; }
+.when { font-family: var(--sans); font-weight: 700; font-size: 1.15rem; }
+
+/* Reader review */
+.review { margin: 0; max-width: 44rem; }
+.review blockquote { margin: 0; font-style: italic; font-weight: 500; font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.35; text-wrap: balance; }
+.review figcaption { margin-top: 1rem; font-family: var(--sans); font-size: 0.98rem; color: inherit; }
+.saturday .review { border-top: 2px solid var(--amber-ink); padding-top: 1rem; }
+.saturday .review blockquote { font-size: 1.15rem; line-height: 1.45; } .saturday .review figcaption { margin-top: 0.4rem; font-size: 0.92rem; }
+
+/* First pages */
+.reading { background: var(--paper); color: #1d1a16; } .reading .wrap { display: grid; justify-content: center; }
+.reading article { max-width: 38rem; font-size: clamp(1.12rem, 1.7vw, 1.25rem); line-height: 1.7; }
+.reading h2 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 1.75rem; }
+.reading p + p { text-indent: 1.6em; }
+.reading ::selection { background: #1d1a16; }
 /* Home: the record sleeve */
 .front { background: var(--emerald); overflow: hidden; position: relative; isolation: isolate; }
 .front::before { /* the elevator light, behind the record */
